@@ -15,14 +15,14 @@ import time
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parent.parent
-SERVE = Path.home() / "Documents/GitHub/atelier/tools/serve_static.py"
+SERVE = Path.home() / "Documents/GitHub/atelier/rust/target/release/atelier-rs"
 
 
 def run(path):
     with socket.socket() as probe:
         probe.bind(("127.0.0.1", 0))
         port = probe.getsockname()[1]
-    server = subprocess.Popen(["python3", str(SERVE), str(port)], cwd=REPO,
+    server = subprocess.Popen([str(SERVE), "serve-static", str(port)], cwd=REPO,
                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1)
     try:

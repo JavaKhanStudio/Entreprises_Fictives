@@ -21,7 +21,7 @@ from PIL import Image
 from playwright.sync_api import sync_playwright
 
 REPO = Path(__file__).resolve().parents[2]
-SERVE = Path.home() / "Documents/GitHub/atelier/tools/serve_static.py"
+SERVE = Path.home() / "Documents/GitHub/atelier/rust/target/release/atelier-rs"
 TAKEN_FROM = "c03c509"
 # What tools/check_trombone.py launches, and the renderer Lighthouse's Chrome ends up with.
 SOFTWARE_GL = ["--use-gl=angle", "--use-angle=swiftshader", "--enable-unsafe-swiftshader"]
@@ -93,7 +93,7 @@ def lighthouse(root):
     with socket.socket() as probe:
         probe.bind(("127.0.0.1", 0))
         port = probe.getsockname()[1]
-    server = subprocess.Popen(["python3", str(SERVE), str(port)], cwd=root,
+    server = subprocess.Popen([str(SERVE), "serve-static", str(port)], cwd=root,
                               stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
     time.sleep(1)
     try:
