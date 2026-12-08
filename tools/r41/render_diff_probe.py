@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Where and how much file:// and http:// differ, when render_pages says "different pictures".
 
-    python3 tools/render_diff_probe.py [--runs 5] [--width 390] [--load N] gobelin/index.html ...
+    python3 tools/r41/render_diff_probe.py [--runs 5] [--width 390] [--load N] gobelin/index.html ...
 
 Prints, per run, "same" or the box that differs and its largest difference out of 255, and exits
 1 if any run differed. --load N keeps N processes spinning meanwhile, for a flake that only shows

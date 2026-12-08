@@ -37,7 +37,7 @@ def whole_page(page, width):
     Not screenshot(full_page=True): that resizes the page inside the capture, and the rounded
     corners on a composited layer (Gobelin's sticky blurred .haut, its active menu pill) came
     out in one of two rasters, 39 pixels apart by at most 4/255. The window takes the page's
-    height first, and the page gets two frames to settle (r41, tools/render_diff_probe.py).
+    height first, and the page gets two frames to settle (proved by r41).
     A page of fractional height is rounded up, so a min-height: 100vh footer can sit under a
     pixel lower than in a smaller window: one line of its text may land a pixel off (r41).
     """

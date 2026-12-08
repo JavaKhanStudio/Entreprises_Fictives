@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """The takes of r90: the look of the comets on Inviolia's home, and its feed against its clock.
 
-    python3 tools/inviolia_live_takes.py OUT     # films and sheets in OUT, for `atelier attach --stamp`
-    python3 tools/inviolia_live_takes.py sweep   # each feed take's height and overflow over 30 s
+    python3 tools/r90/inviolia_live_takes.py OUT     # films and sheets in OUT, for `atelier attach --stamp`
+    python3 tools/r90/inviolia_live_takes.py sweep   # each feed take's height and overflow over 30 s
 
 Comets. A: as shipped on r78. B: neon, a short bright bolt with no arc left behind. C: none.
 Feed.   A: the clock runs forward, lines drawn from the page's own targets and attacks.
@@ -24,7 +24,7 @@ from pathlib import Path
 from PIL import Image
 from playwright.sync_api import sync_playwright
 
-SITE = Path(__file__).resolve().parent.parent / "inviolia"
+SITE = Path(__file__).resolve().parents[2] / "inviolia"
 WIDE, PHONE = (1280, 800), (390, 844)
 BAND = 56       # plain, on top of each panel, where the stamp lands: it covers no word
 BLOCK = '<b>BLOQUÉE</b></p>'
