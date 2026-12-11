@@ -15,11 +15,13 @@ import io
 import multiprocessing
 import sys
 import threading
+from pathlib import Path
 
 from PIL import Image, ImageChops
 from playwright.sync_api import sync_playwright
 
-import render_pages
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+import render_pages  # noqa: E402  tools/, one up since r136 moved this record
 
 
 def spin():
