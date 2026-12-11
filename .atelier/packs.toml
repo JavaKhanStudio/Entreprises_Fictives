@@ -123,3 +123,14 @@ Doctrine: this board has no lines of its own and humour is no doctrine (Simon, p
 Strategy: the family's, in place at ~/Documents/Claude_GDrive_HQ/boards/social-engineering/.atelier/strategy.md (no git there). A new line is proposed there by /find-strategy, never in this repo: a file here is shadowed (atelier source(), r2203).
 CLAUDE.md is loaded by every session: keep it short. README.md is French and public.
 """
+
+[tags.port]
+label = "Rust port"
+description = "Converting a part of this repo's own Python to Rust: built behind its two-line shim, proven by parity on the real tree, switched in the part's last commit. Beside the domain tag of what it ports (shared+port)"
+context = """
+PLAN: this repo has no docs/rust-port.md. Its parts are r133's: tools/r133/census.md (each file, what it drives), tools/r133/cut.py --dry (the parts and their order), tools/r133/filed.json (their refs), tools/r133/live.txt (the live .py). The method is ~/Documents/GitHub/ficelle/docs/rust-port.md: strangler, tests as the spec, its "A visuel's own crate" section (r2131).
+CRATE: none yet. r135 (the foundation) builds rust/, the shim helper and the python_left gate, and settles the build command and target dir: read its note before any other part.
+SWITCH: each tools/<x>.py or tests/<x>.py stays at its path as a two-line shim (CLAUDE.md and the packs name them), written in the part's LAST commit after parity; the Python replaced is kept as tools/r<N>/old_<name>.py.
+PARITY: in a scratch git clone --shared of origin/main on your own port: exit, stdout (ports, pids, seconds masked) and pictures pixel-equal, on the tree, each --control and one planted fault, run twice. A --control keeps biting.
+DRIVERS: the tools use Playwright on real Chrome (channel="chrome"), Firefox and Safari through safaridriver; ficelle-rs drives Chromium over CDP only. A missing driver call goes on Ficelle's board, #browser, and the part waits.
+"""
