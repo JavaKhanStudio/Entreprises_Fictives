@@ -8,7 +8,7 @@
 [tags.shared]
 label = "Skeleton & gate"
 visual = true          # a screen: handed the style, its close needs a Chose: line (r3903)
-description = "What all the sites share: shared/, the root index, the footer, and the tools/ and tests/ that check every site (check_sites gate, check_names, check_pages, render_pages)"
+description = "What all the sites share: shared/, the root index, the footer, and the tools/ and tests/ that check every site (check_sites gate, check_names, check_pages, render_pages). Not one site's own page or its own check tool (check_trombone, check_badge, check_configurateur, check_inviolia): that is the site's tag alone"
 context = """
 FILES: index.html + index.css (the root list; its words name no count, Simon on r10), shared/base.css (no company's look), shared/modele.html (every page's start and footer). Details: .atelier/notes/shared.md.
 ROOT LIST: its envelopes are CSS only (r77), frozen by renders: after touching them run python3 tools/check_racine.py OUT, and for their timings or flap tools/check_racine_frames.py OUT. A new company: its name in CARDS in those tools, its --teinte and --cadre in index.css.
